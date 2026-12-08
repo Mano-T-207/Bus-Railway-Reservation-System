@@ -3,7 +3,7 @@
 ## Main flow
 ```mermaid
 flowchart TD
-    A([Start]) --> B[Load data from passengers.dat]
+    A([Start]) --> B["Load route list and the selected route's data"]
     B --> C[Show main menu]
     C --> D{Choice}
     D -->|1| E[Display seat map]
@@ -13,6 +13,7 @@ flowchart TD
     D -->|5| I[Reservation report]
     D -->|6| J[View waiting list]
     D -->|7| K[Union demo]
+    D -->|8| R["Routes: view, select, add, change fare"]
     D -->|0| L[Save data]
     E --> C
     F --> C
@@ -21,6 +22,7 @@ flowchart TD
     I --> C
     J --> C
     K --> C
+    R --> C
     L --> M([End])
 ```
 
@@ -56,10 +58,11 @@ flowchart TD
 ```
 
 ## Algorithm (summary)
-1. Load saved data; if none, initialise 40 seats.
-2. Show menu, read choice (validated).
-3. **Book:** read details → if seat free, assign by preference and compute fare; else add to waiting list. Save.
-4. **Cancel:** find PNR → refund = fare × slab % → log → free seat → promote first waiting passenger. Save.
-5. **Fare:** base (+window surcharge) × weekend peak × (1 − discount).
-6. **Report:** loop over seats, count passengers, total revenue, write `report.txt`.
-7. On exit, save data.
+1. Load the route list; if no saved data exists, start with default routes and 40 free seats per route.
+2. Show the menu and read a validated choice.
+3. **Book:** read details, then if a seat is free assign it by preference and compute the fare; otherwise add the passenger to the waiting list. Save.
+4. **Cancel:** find the PNR, refund = fare x slab percentage (90%, 50% or 25%), write the log, free the seat, then confirm the first waiting passenger. Save.
+5. **Fare:** base fare (plus window surcharge) x weekend peak x (1 minus discount).
+6. **Report:** loop over the seats, count passengers and total revenue, and write `report.txt`.
+7. **Routes:** view the list, select a route (loads that route's bus), add a route, or change a fare.
+8. On exit, save the data.
