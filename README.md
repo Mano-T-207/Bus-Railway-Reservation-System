@@ -5,10 +5,10 @@
 ## Team Members and Modules
 | Roll No | Name | GitHub Username | Module |
 |---|---|---|---|
-| 26CS191 | Krithiksha V | @your-username | Module 1 – `seats.c` (seat map, file save/load) |
-| 26CS198 | Madhu Sudhanan S | @your-username | Module 2 – `booking.c` (booking, ID union, waiting list entry) |
-| 26CS200 | Madhumitha M | @your-username | Module 3 – `cancel.c` (cancellation, refund, auto-promotion) |
-| 26CS207 | Mano T | @your-username | Module 4 – `fare.c`, `main.c` (fare, report, menu) |
+| 26CS191 | Krithiksha V | @Krithiksha13| Module 1 – `seats.c` (seat map, file save/load) |
+| 26CS198 | Madhu Sudhanan S | @madhusudhanan392008-web | Module 2 – `booking.c` (booking, ID union, waiting list entry) |
+| 26CS200 | Madhumitha M | @Madhu829829 | Module 3 – `cancel.c` (cancellation, refund, auto-promotion) |
+| 26CS207 | Mano T | @Mano-T-207| Module 4 – `fare.c`, `main.c` (fare, report, menu) |
 
 ## Problem Statement
 Manual bus/railway ticket booking leads to double-booked seats, wrong fares, unfair refunds and lost records. This console program manages seats, bookings, cancellations, fares and reports, and stores everything in files.
@@ -79,5 +79,5 @@ See [docs/flowchart.md](docs/flowchart.md).
 ![Union demo](screenshots/04-union-demo.png)
 
 ## Links
-- Repository: https://github.com/your-username/bus-railway-reservation
+- Repository: 
 - GitHub Pages: https://your-username.github.io/bus-railway-reservation/
