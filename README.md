@@ -101,7 +101,7 @@ reservation.exe        # Windows
 
 **Cancelling a ticket (50% refund slab)**
 
-![Cancel](screenshots/Cancel.png)
+![Cancel](screenshot/Cancel.png)
 
 **Waiting list**
 
