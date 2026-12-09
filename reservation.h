@@ -1,5 +1,5 @@
-/* reservation.h - shared declarations (Team 10)
- * Bus and Railway Reservation Management System */
+/* reservation.h - shared declarations */
+ /* Bus and Railway Reservation Management System */
 #ifndef RESERVATION_H
 #define RESERVATION_H
 
