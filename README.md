@@ -2,7 +2,8 @@
 
 **Course:** C Programming (U25RCSG01) | **Team 10 – Project 10**
 
-**Live page:** https://mano-t-207.github.io/Bus-Railway-Reservation-System/
+**Live page:** https://mano-t-207.github.io/Bus-Railway-Reservation-System/  
+ 
 **Repository:** https://github.com/Mano-T-207/Bus-Railway-Reservation-System
 
 ## Team Members and Modules
@@ -87,11 +88,6 @@ gcc src/*.c -o reservation
 reservation.exe        # Windows
 ```
 **Dev-C++:** File, New, Project, Console Application (C). Add all `.c` and `.h` files from `src/`, then Execute, Rebuild All, and Run.
-
-## Flowchart and Algorithm
-[View the flowchart and algorithm](https://github.com/Mano-T-207/Bus-Railway-Reservation-System/blob/main/docs/flowchart.md)
-
-(The flowchart is drawn with Mermaid, which GitHub shows directly on that page.)
 
 ## Screenshots
 
